@@ -57,6 +57,44 @@ Menggunakan fungsi "floor" pada query ini, saya membulatkan setiap nilai dalam k
 9. Membulatkan Anggaran ke Dua Desimal di Tabel “department”
 Menggunakan fungsi "round" pada query ini, saya membulatkan setiap nilai dalam kolom "budget" menjadi dua desimal dan menampilkan hasilnya dalam kolom baru dengan nama "rounded_budget".
 
+![Screenshot (216)](https://github.com/azzmmft/schema-akademik/assets/133874156/bc6016e7-c270-4c24-a914-36e59ffa7fbc)
+hasil
+![Screenshot (217)](https://github.com/azzmmft/schema-akademik/assets/133874156/4fdfd2dd-3519-4a50-a241-54de769d030f)
 
+10. Menghitung Akar Kuadrat dari Gaji di Tabel “instructor”
+Dalam operasi ini, saya akan menghitung nilai akar kuadrat dari setiap entri dalam kolom "salary" dan menyajikannya sebagai "square_root_salary".
 
+![Screenshot (218)](https://github.com/azzmmft/schema-akademik/assets/133874156/435bcf4a-32e9-4600-891a-aa598c09e660)
+hasil
+![Screenshot (219)](https://github.com/azzmmft/schema-akademik/assets/133874156/ae1e673e-c16d-445b-a80a-563fa6ba8ad9)
+
+11. Mengambil Bagian Awal Nama (sebelum spasi).
+Untuk mendapatkan tanggal saat ini dalam SQL, saya menggunakan fungsi CURDATE().
+
+![Screenshot (220)](https://github.com/azzmmft/schema-akademik/assets/133874156/103bd8dd-cb4f-4d25-89a4-4a51ae71aeb3)
+
+12.  Mendapatkan Waktu Sekarang
+Untuk mendapatkan waktu saat ini dalam SQL, saya menggunakan fungsi CURTIME().
+
+![Screenshot (222)](https://github.com/azzmmft/schema-akademik/assets/133874156/29cc8564-d3dc-4a33-a1b1-3514bfca67ec)
+
+13. Mendapatkan Timestamp Kustom
+Dalam operasi ini, saya akan menghasilkan timestamp berdasarkan tanggal dan waktu yang telah ditentukan.
+
+![Screenshot (224)](https://github.com/azzmmft/schema-akademik/assets/133874156/923c85f8-7c3c-4362-ad61-9ce7694df572)
+
+14. Menghitung Total Kredit di Tabel “course”
+Dalam langkah ini, saya akan menghitung jumlah total kredit dari semua kursus dan menampilkan hasilnya sebagai "total_credits".
+
+![Screenshot (225)](https://github.com/azzmmft/schema-akademik/assets/133874156/04cab7ed-d4a8-4db1-ab86-ab387a79d731)
+
+15. Menghitung Gaji Rata-rata di Tabel “instructor”
+Dalam tugas ini, saya akan menghitung rata-rata gaji dari semua instruktur dan menampilkan hasilnya sebagai "average_salary".
+
+![Screenshot (226)](https://github.com/azzmmft/schema-akademik/assets/133874156/ac9fa1ce-2bee-4606-a38f-4d363eb413ca)
+
+16. Menghitung Jumlah Total Mahasiswa per Departemen dengan lebih dari Satu Mahasiswa
+Dalam langkah ini, saya akan menghitung jumlah total mahasiswa untuk setiap departemen dan hanya menampilkan departemen yang memiliki lebih dari satu mahasiswa.
+
+![Screenshot (227)](https://github.com/azzmmft/schema-akademik/assets/133874156/62848735-6e9f-4db5-9b78-2ee48a296a3b)
 
